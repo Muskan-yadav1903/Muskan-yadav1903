@@ -1,92 +1,130 @@
-# 👋 Hi, I'm Muskan Yadav  
-💻 **Software Engineer | Full Stack Developer | Problem Solver**  
-Passionate about designing scalable applications, real-time systems, and solving complex problems with clean and efficient code.  
+
+# 👋 Hi, I'm Muskan Yadav
+
+💻 **Software Engineer | Full Stack Developer | Problem Solver**
+
+Passionate about building scalable web applications, developing real-time systems, and solving problems through clean, efficient, and maintainable code.
 
 ---
 
-## 🚀 About Me  
-- 🎓 Pursuing **B.Tech in Computer Science Engineering** (Kurukshetra University, 2021–2025) – CGPA: 7.6  
-- 💼 Software Developer Intern at **Cha Chi Communications Private Limited** *(Feb 2026 – Present)*  
-- 💼 Full Stack Development Intern at **ThinkNext Technologies Pvt. Ltd.** *(Jul 2024 – Sep 2024)*  
-- 🛠 Strong in **Web Development, Data Structures, Algorithms, and Cloud Integration**  
-- 🏆 Active participant in **Hackathons (SIH, Kavach, Flipkart Grid 5.0)** and winner of multiple **college tech & cultural events**  
-- 🎯 Enthusiastic about building real-time apps, microservices, and REST APIs  
+## 🚀 About Me
+
+- 🎓 B.Tech in Computer Science Engineering from **Kurukshetra University (2021–2025)** | CGPA: 7.8
+- 💼 Worked as a **Software Developer at Cha Chi Communications Pvt. Ltd.**
+- 💻 Previously worked as a **Full Stack Development Intern at ThinkNext Technologies Pvt. Ltd.**
+- 🛠 Experienced in full-stack development using **React.js, Node.js, Express.js, and MongoDB**
+- 🤖 Exploring **Generative AI, Large Language Models (LLMs), and LangChain**
+- 🎯 Interested in building scalable applications, REST APIs, and real-time collaborative systems.
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-### 🏢 Software Developer Intern — *Cha Chi Communications Private Limited*
-📅 **Feb 2026 – Present** | 📍 Gurugram, India
+### 🏢 Software Developer — Cha Chi Communications Pvt. Ltd.
+📅 **February 2026 – July 2026** | 📍 Gurugram, India
 
-> End-to-end ownership of the [indexnation.ai](https://indexnation.ai) platform — from UI development to backend integration and production deployment.
+- 🚀 Built and deployed the [Indexnation.ai](https://indexnation.ai) platform, managing frontend development, backend integration, and production deployment.
+- 🔗 Developed and maintained full-stack web applications using React.js, Node.js, Express.js, and MongoDB.
+- ⚡ Implemented RESTful APIs for efficient communication between frontend and backend systems.
+- 🎨 Designed responsive user interfaces using CSS, ensuring cross-device compatibility.
+- 🛠 Improved application performance through debugging, code refactoring, and development best practices.
+- 🤝 Contributed to company projects, including the Cha-Chi website, by developing features and resolving technical issues.
 
-- 🚀 Built and deployed the **[indexnation.ai](https://indexnation.ai)** platform end-to-end, handling frontend development, backend integration, and production deployment using **React.js, Node.js, Express.js, and MongoDB**
-- 🔗 Developed and maintained **scalable full-stack web applications**, implementing RESTful APIs to enable efficient data flow and seamless communication between frontend and backend systems
-- 🎨 Designed **responsive, high-performance UIs** using Tailwind CSS, ensuring an intuitive user experience and cross-device compatibility across web platforms
-- ⚡ Optimized application performance through **efficient debugging, code refactoring, and best development practices**, resulting in faster load times and improved system reliability
-- 🤝 Collaborated with cross-functional teams in an **agile environment** to ship new features, resolve technical issues, and continuously improve application functionality and stability
+### 🏢 Full Stack Development Intern — ThinkNext Technologies Pvt. Ltd.
+📅 **July 2024 – August 2024** | 📍 Mohali, Punjab
 
----
-
-### 🏢 Full Stack Development Intern — *ThinkNext Technologies Pvt. Ltd.*
-📅 **Jul 2024 – Sep 2024** | 📍 India
-
-> Gained hands-on experience in end-to-end web application development in a team-driven, agile environment.
-
-- 🌐 Built and deployed **responsive full-stack web applications** using React.js, Node.js, Express.js, and MongoDB
-- 🗄️ Designed **database schemas** and handled CRUD operations with MongoDB, improving data retrieval efficiency
-- 🔐 Implemented **user authentication and session management** using JWT and secure middleware patterns
-- 🎨 Developed pixel-perfect, **mobile-responsive UIs** with React.js and TailwindCSS from design wireframes
-- ⚡ Integrated **real-time features** using Socket.io, enhancing user engagement and interactivity
-- 📚 Participated in daily standups, sprint planning, and code reviews, adapting to **agile development practices**
+- 🌐 Developed responsive and intuitive UI components to improve user experience.
+- ⚡ Enhanced application performance through optimized routing and efficient state management.
+- 🔗 Gained hands-on experience with RESTful APIs and scalable application architecture.
+- 🤝 Collaborated with cross-functional teams to deliver production-ready features.
 
 ---
 
-## 🛠 Tech Stack  
-**Languages:** JavaScript, C, C++  
-**Frameworks & Libraries:** Node.js, Express.js, React.js, TailwindCSS, HTML5, CSS  
-**Databases:** MongoDB, Firebase  
-**Tools:** Git, GitHub, VS Code, Code Blocks  
+## 🛠 Tech Stack
+
+**Programming Languages**
+- JavaScript, Python, C++
+
+**Frameworks & Libraries**
+- React.js, Node.js, Express.js, FastAPI
+- Tailwind CSS, HTML5, CSS
+
+**AI & Generative AI**
+- Generative AI, Large Language Models (LLMs), LangChain
+
+**Databases**
+- MongoDB, PostgreSQL, SQL, Firebase, Supabase
+
+**Developer Tools**
+- Git, GitHub, VS Code, Postman
+
+**Core Concepts**
+- Data Structures & Algorithms
+- RESTful APIs
+- Full Stack Development
+- Real-Time Communication
+- Problem Solving
 
 ---
 
-## 📌 Featured Projects  
+## 📌 Featured Projects
 
-### 🛒 [Compare-Cart](https://github.com/Muskan-yadav1903/CompareCart-Website.git)  
-A responsive app to compare product prices with **wishlist, filters, feedback, ratings, and size/color comparison**.  
-Tech: React.js, Node.js, Express.js, MongoDB  
+### 💻 Real-time Collaborative Code Editor
+A full-stack collaborative code editor enabling multiple users to code together in real time.
 
-### 💬 [Talk-A-Tive](https://github.com/Muskan-yadav1903/Talk-A-Tive-.git)  
-A **full-stack real-time chat app** with one-to-one/group chat, authentication, notifications, and user presence tracking.  
-Tech: Node.js, Express.js, MongoDB, Socket.io  
+- Implemented WebSocket-based real-time code synchronization.
+- Developed unique room generation for multi-user collaboration.
+- Integrated CodeMirror for syntax highlighting.
+- Added live participant updates and instant notifications.
 
-### ♟ [Chess Game](https://github.com/Muskan-yadav1903/Chess-Game.git)  
-A **real-time multiplayer chess game** with drag-and-drop interface, move validation, and spectator support.  
-Tech: Node.js, Express.js, Socket.io, Chess.js  
+**Tech:** React.js, Node.js, Express.js, Socket.io, CodeMirror
 
----
+### 🔗 URL Shortener
+A responsive URL shortening application with QR code generation and easy link management.
 
-## 🏆 Achievements  
-- 🥇 **Gold Badge** in Problem Solving on HackerRank  
-- 💡 Solved **300+ problems** on LeetCode, GFG & HackerRank  
-- 🚀 Hackathon Experience: **SIH, Kavach, Flipkart Grid 5.0**  
-- 🏅 Multiple awards in **college-level tech & cultural competitions**  
+- Implemented URL shortening and URL validation.
+- Integrated QR code generation.
+- Added one-click copy and download functionality.
+- Used Supabase for database integration and efficient state management.
 
----
+**Tech:** React.js, Supabase, Tailwind CSS, Shadcn UI
 
-## 📊 GitHub Stats  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muskan-yadav1903&layout=compact&theme=tokyonight)  
+### 🤖 Gemini Clone
+An AI-powered chatbot that generates intelligent responses using Google's Generative AI SDK.
 
----
+- Integrated Google Generative AI SDK for AI-powered conversations.
+- Implemented prompt processing and contextual responses.
+- Designed a responsive chatbot interface.
 
-## 🌐 Connect with Me  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://github.com/Muskan-yadav1903/Protfolio.git)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muskan-yadav-3b7990265/)  
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muskan-yadav1903)  
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=white)](https://leetcode.com/u/MuskanYadav19/)  
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muskanyadav8901@gmail.com)  
+**Tech:** React.js, Google Generative AI SDK, JavaScript
 
 ---
 
-⭐️ _"Code is where imagination meets logic — I love turning ideas into impactful solutions."_
+## 🏆 Achievements
+
+- 🥇 Gold Badge in Problem Solving on HackerRank.
+- 💡 Solved 300+ problems across LeetCode, GeeksforGeeks, and HackerRank.
+- 🚀 Participated in Smart India Hackathon, Kavach, and Flipkart Grid 5.0.
+- 🏅 Recognized in college-level technical and cultural competitions.
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muskan-yadav1903&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muskan-yadav1903&layout=compact&theme=tokyonight)
+
+---
+
+## 🌐 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/muskan-yadav-3023rs/)
+- 💻 [GitHub](https://github.com/Muskan-yadav1903)
+- 🌐 [Portfolio](https://new-portfolio-theta-jade-23.vercel.app/)
+- 🧩 [LeetCode](https://leetcode.com/u/MuskanYadav19/)
+- 📧 [Email](mailto:muskanyadav8901@gmail.com)
+
+---
+
+⭐ *"Code is where imagination meets logic — I love turning ideas into impactful solutions."*
